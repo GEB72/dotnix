@@ -64,11 +64,13 @@
 
     # Apps
     qbittorrent
+    tor-browser
     atlauncher
     obsidian
     spotify
     firefox
     neovim
+    slskd
     yazi
     mpv
 
