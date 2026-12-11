@@ -45,6 +45,7 @@
     lazygit
     bottom
     kitty
+    tmux
 
     # LSP
     lua-language-server

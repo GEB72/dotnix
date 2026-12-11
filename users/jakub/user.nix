@@ -55,10 +55,8 @@
     packages = with pkgs; [ ];
   };
 
-  # Configure home-manager
-  home-manager = {
-    useGlobalPkgs = true;
-    useUserPackages = true;
-    users.jakub = ./home/home.nix;
-  };
+  # Public half of the sops-managed ssh key
+  systemd.tmpfiles.rules = [
+    "L+ /home/jakub/.ssh/id_ed25519.pub - - - - ${./public-keys/id_me.pub}"
+  ];
 }

@@ -40,6 +40,15 @@
   users.defaultUserShell = pkgs.zsh;
   programs.zsh.promptInit =
     "source ${pkgs.zsh-powerlevel10k}" + "/share/zsh-powerlevel10k/powerlevel10k.zsh-theme";
+  programs.zsh.autosuggestions.enable = true;
+  programs.zsh.syntaxHighlighting.enable = true;
+  programs.zsh.ohMyZsh = {
+    enable = true;
+    plugins = [
+      "git"
+      "aws"
+    ];
+  };
 
   # Increase sudo time
   security.sudo.extraConfig = ''
