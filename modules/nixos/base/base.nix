@@ -14,10 +14,10 @@
 
   # Disable mutable users
   users.mutableUsers = false;
-  
+
   # Default editor
   programs.neovim.defaultEditor = true;
-  
+
   # Plasma 6
   services.desktopManager.plasma6.enable = true;
   services.displayManager.sddm.wayland.enable = true;
@@ -60,7 +60,7 @@
   systemd.user.settings.Manager = {
     DefaultTimeoutStopSec = 5;
   };
-  
+
   # Nix Link Loader for dynamically linked executables
   programs.nix-ld.enable = true;
 
@@ -75,6 +75,6 @@
         "nix-community.cachix.org-1:mB9FSh9qf2dCimDSUo8Zy7bkq5CX+/rkCWyvRCYg3Fs="
       ];
     };
-  };  
+  };
 
 }
