@@ -31,6 +31,7 @@
     audacious
     bluez
     mixxx
+    slskd
 
     # Language/Dev
     javaPackages.compiler.openjdk25
@@ -70,7 +71,6 @@
     spotify
     firefox
     neovim
-    slskd
     yazi
     mpv
 

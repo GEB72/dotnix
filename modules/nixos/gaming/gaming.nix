@@ -7,6 +7,9 @@
     KERNEL=="uinput", MODE="0660", GROUP="pgriffais", OPTIONS+="static_node=uinput"
     KERNEL=="hidraw*", ATTRS{idVendor}=="28de", MODE="0666"
     KERNEL=="hidraw*", KERNELS=="*28DE:*", MODE="0666"
+
+    # DJ controller rules
+    SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTRS{idVendor}=="2b73", GROUP="users", MODE="0660"
   '';
 
   # Steam
