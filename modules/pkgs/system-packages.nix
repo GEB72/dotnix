@@ -65,7 +65,7 @@
 
     # Apps
     qbittorrent
-    tor-browser
+    claude-code
     atlauncher
     obsidian
     spotify
